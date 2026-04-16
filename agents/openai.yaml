@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flutter Base Project"
+  short_description: "Create neutral Flutter base projects with MVVM+Cubit"
+  default_prompt: "Use $flutter-base-project to scaffold a neutral Flutter base project with MVVM, Cubit, GoRouter, and shared overlay helpers."

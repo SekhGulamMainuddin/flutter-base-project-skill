@@ -1,0 +1,9 @@
+{
+  "app.title": "Starter App",
+  "sample.title": "Sample Feature",
+  "sample.body": "This screen demonstrates the starter MVVM + Cubit setup.",
+  "common.retry": "Retry",
+  "common.continue": "Continue",
+  "common.ok": "OK",
+  "common.cancel": "Cancel"
+}

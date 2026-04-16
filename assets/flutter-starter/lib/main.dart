@@ -1,0 +1,17 @@
+import 'dart:async';
+
+import 'package:flutter/material.dart';
+import 'package:starter_app/core/init_app.dart';
+import 'package:starter_app/core/main_app.dart';
+
+Future<void> main() async {
+  runZonedGuarded(() async {
+    WidgetsFlutterBinding.ensureInitialized();
+    await initApp();
+    runApp(const MainApp());
+  }, (error, stackTrace) {
+    FlutterError.reportError(
+      FlutterErrorDetails(exception: error, stack: stackTrace),
+    );
+  });
+}
