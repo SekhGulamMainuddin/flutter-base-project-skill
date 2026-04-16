@@ -63,6 +63,12 @@ Use only what the task needs, but the user's normal stack is:
 - `flutter_gen_runner`
 - `build_runner`
 
+For new app bootstrapping with this skill, also account for:
+
+- `change_app_package_name` as a temporary dev dependency used only to apply the final package name
+- `flutter_native_splash` as optional splash tooling
+- `flutter_launcher_icons` as optional launcher-icon tooling
+
 ## `MainApp` Pattern
 
 Keep `MainApp` responsible for:
@@ -84,7 +90,10 @@ Prefer a neutral base theme with:
 
 When bootstrapping a new app from this skill:
 
+- require the package name before finishing setup
+- add the temporary package-name dependency, run the rename command, then remove it
 - keep Firebase optional unless the user asks for it
 - keep generated asset/color/font hooks prepared in `pubspec.yaml`
+- keep splash and launcher icon config stubs ready even if the user does not provide assets yet
 - keep placeholder app name and package imports easy to rename
 - avoid copying any product-specific environment values

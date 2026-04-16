@@ -31,6 +31,9 @@ dev_dependencies:
   retrofit_generator: ^9.1.9
   json_serializable: ^6.9.0
   flutter_gen_runner: ^5.10.0
+  change_app_package_name: ^1.5.0
+  flutter_native_splash: ^2.4.7
+  flutter_launcher_icons: ^0.14.4
 
 flutter_gen:
   output: lib/gen/
@@ -45,6 +48,7 @@ flutter:
     - assets/locales/
     - assets/colors/
     - assets/images/
+    - assets/branding/
 
   fonts:
     - family: AppSans
@@ -55,3 +59,16 @@ flutter:
           weight: 500
         - asset: assets/fonts/AppSans-Bold.ttf
           weight: 700
+
+# Temporary package-name tool:
+# 1. Keep this dependency only until the app package name is updated.
+# 2. Run: dart run change_app_package_name:main com.example.app
+# 3. Remove change_app_package_name from dev_dependencies.
+
+# Optional splash tooling:
+# Keep the config in flutter_native_splash.yaml and run:
+# dart run flutter_native_splash:create
+
+# Optional launcher icon tooling:
+# Keep the config in flutter_launcher_icons.yaml and run:
+# dart run flutter_launcher_icons

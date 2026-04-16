@@ -7,6 +7,7 @@ import 'package:starter_app/core/main_app.dart';
 Future<void> main() async {
   runZonedGuarded(() async {
     WidgetsFlutterBinding.ensureInitialized();
+    // Package name is expected to be finalized immediately after project creation.
     await initApp();
     runApp(const MainApp());
   }, (error, stackTrace) {
